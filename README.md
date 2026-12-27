@@ -11,7 +11,7 @@ Static site for Netlify. No build step: publish directory is `.`.
 Copy `profile-amara-bennett.html`, change the details, remove the black "Sample profile" bar and the `noindex` line, then add the page to `sitemap.xml`.
 
 ## Styles
-All pages use `assets/beautyjar-1.css`. Browsers keep it for a year, so if you change it, rename it (for example `beautyjar-2.css`) and update the pages.
+All pages use `assets/beautyjar-2.css`. Browsers keep it for a year, so if you change it, rename it (for example `beautyjar-3.css`) and update the pages.
 
 ## Sign-up dates
 The form records the date in `joined_on`. Netlify also records when each form arrived.

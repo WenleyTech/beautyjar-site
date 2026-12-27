@@ -26,15 +26,94 @@
   status = 301
   force = true
 
-# Preserve useful routes from the previous BeautyJar site.
+# Old pages that no longer exist.
+
+[[redirects]]
+  from = "/sample-provider-listing"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/sample-provider-listing.html"
-  to = "/profile-abby-sample"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/profile-abby-sample"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/profile-abby-sample.html"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-abby-sample"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-abby-sample.html"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-amara-bennett"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-amara-bennett.html"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-david-chen"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-david-chen.html"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-kaan-demir"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/spotlight-kaan-demir.html"
+  to = "/profile-amara-bennett"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/verified-badge"
+  to = "/about#credential-check"
   status = 301
   force = true
 
 [[redirects]]
   from = "/verified-badge.html"
+  to = "/about#credential-check"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/how-we-verify"
   to = "/about#credential-check"
   status = 301
   force = true
@@ -46,19 +125,205 @@
   force = true
 
 [[redirects]]
+  from = "/for-providers"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/for-providers.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-spotlight"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/provider-spotlight.html"
-  to = "/for-providers#examples"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/get-featured"
+  to = "/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/get-featured.html"
-  to = "/for-providers#memberships"
+  to = "/"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/apply.html"
-  to = "/for-providers#memberships"
+  from = "/founding-provider"
+  to = "/apply"
   status = 301
+  force = true
+
+[[redirects]]
+  from = "/founding-provider.html"
+  to = "/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-invitation"
+  to = "/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-invitation.html"
+  to = "/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-onboarding"
+  to = "/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-onboarding.html"
+  to = "/apply"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/founding-provider-complete"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/founding-provider-complete.html"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-invitation-complete"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/provider-invitation-complete.html"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/onboarding-complete"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/onboarding-complete.html"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you.html"
+  to = "/apply-complete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/founding-provider-terms"
+  to = "/provider-terms"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/founding-provider-terms.html"
+  to = "/provider-terms"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/invited-provider-terms"
+  to = "/provider-terms"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/invited-provider-terms.html"
+  to = "/provider-terms"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coming-soon"
+  to = "/free-reports"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coming-soon.html"
+  to = "/free-reports"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/the-edit"
+  to = "/free-reports"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/the-edit.html"
+  to = "/free-reports"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/providers"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/providers.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/treatments"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/treatments.html"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/editorial-standards"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/editorial-standards.html"
+  to = "/"
+  status = 302
   force = true

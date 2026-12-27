@@ -293,18 +293,6 @@
   force = true
 
 [[redirects]]
-  from = "/providers"
-  to = "/"
-  status = 302
-  force = true
-
-[[redirects]]
-  from = "/providers.html"
-  to = "/"
-  status = 302
-  force = true
-
-[[redirects]]
   from = "/treatments"
   to = "/"
   status = 302
